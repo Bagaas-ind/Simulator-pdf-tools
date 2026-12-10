@@ -13,7 +13,7 @@ const work = [
 export default function HomePage() {
   return <main className="saroka-shell professional-home">
     <section className="home-heading">
-      <div><p className="eyebrow">RUANG KERJA DOKUMEN</p><h1>Dokumen selesai,<br className="hidden sm:block"/> tanpa alur yang rumit.</h1><p className="home-intro">Kelola PDF, rapikan halaman, konversi file, dan pahami isi dokumen dalam satu tempat.</p><div className="mt-5 flex flex-wrap gap-4 text-xs text-gray-500"><span className="inline-flex items-center gap-2"><Check size={14} className="text-emerald-600"/> Tanpa akun</span><span className="inline-flex items-center gap-2"><LockKeyhole size={14}/> Proses lokal di browser</span></div></div>
+      <div><p className="eyebrow">RUANG KERJA DOKUMEN</p><h1>Dokumen selesai,<br className="hidden sm:block"/> tanpa alur yang rumit.</h1><p className="home-intro">Kelola PDF, rapikan halaman, konversi file, dan pahami isi dokumen dalam satu tempat.</p><div className="mt-5 flex flex-wrap gap-4 text-xs text-gray-500"><span className="inline-flex items-center gap-2"><Check size={14} className="text-emerald-600"/> Tanpa akun</span><span className="inline-flex items-center gap-2"><LockKeyhole size={14}/> Alat PDF diproses di browser</span></div></div>
       <Link href="/alat" className="all-tools-link">Lihat semua alat <ArrowRight size={15}/></Link>
     </section>
     <section className="work-area">
@@ -28,6 +28,6 @@ export default function HomePage() {
       <div className="professional-tool-list">{work.map(({href,icon:Icon,title,detail})=><Link href={href} key={href} className="professional-tool-row"><span className="row-icon"><Icon size={18}/></span><span className="row-copy"><strong>{title}</strong><small>{detail}</small></span><span className="row-type">{href==="/ai-pdf"?"AI":"PDF"}</span><ArrowRight size={16} className="row-arrow"/></Link>)}</div>
     </section>
     <section className="generator-note"><span className="generator-icon"><FileSearch size={19}/></span><div><strong>Perlu membuat dokumen dari awal?</strong><p>Buat surat, laporan, CV, atau notulen dengan bantuan AI.</p></div><Link href="/buat-pdf">Buka AI Generator <ArrowRight size={14}/></Link></section>
-    <footer className="professional-footer"><span>© {new Date().getFullYear()} SAROKA</span><span>Dokumen pribadi tetap berada di perangkatmu untuk alat lokal.</span></footer>
+    <footer className="professional-footer"><span>© {new Date().getFullYear()} SAROKA</span><span>Alat PDF lokal tidak mengunggah file. Fitur AI mengirim prompt atau teks terpilih ke server.</span></footer>
   </main>;
 }
